@@ -18,7 +18,7 @@ If you want to contribute, you can! It's easy, just:
 4. **Wait for one of our representatives** to come in and view your PR changes.
 5. If all checks out, **we will merge your PR** and make your changes upstream!
 
-> **Note:** Direct pushes to the upstream repository are restricted to Boowat employees, including `zeankundev`.
+> **Note:** Direct pushes to the upstream repository are restricted to Kowles employees, including `zeankundev`.
 
 ## 📦 Repositories
 - `NextDesktop`: The CompassCAD NEXT desktop app
