@@ -4,7 +4,7 @@
 
 # CompassCAD
 
-Hey there! This is our new home for all things CompassCAD, now happily owned by [Boowat](https://github.com/boowat) (where the [original author of CompassCAD](https://github.com/zeankundev) now works)!
+Hey there! This is our new home for all things CompassCAD, now happily owned by [Kowles](https://github.com/boowat) (then Boowat, where the [original author of CompassCAD](https://github.com/zeankundev) now works)!
 
 With this, as a separate organization for all things CompassCAD, we can deliver updates efficiently while focusing on our long-term mission of **making CAD easy for everyone**.
 
